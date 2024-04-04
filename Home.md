@@ -15,7 +15,7 @@ um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
 ### 1.1 _**Catálogo dos Atores**_
- **Ator** | **Descrição** |
+ |**Ator** | **Descrição** |
 | --- | --- |
 | Cliente | Usuário da máquina de vender bilhetes.|
 ### 1.2 _**Diagrama de caso de uso**_
@@ -33,4 +33,15 @@ sua operação.
 | **Pós-Condição**|O valor inserido é adicionado ao saldo total disponível. |
 | **Pontos de Inclusão**|N/D|
 | **Pontos de inclusão**|N/D |
+
+
+
+|**Ações do Ator**|**Ações do Sistema**|
+| --- | --- |
+| 1. O Cliente insere uma nota de papelmoeda.| |
+| |2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
+| |3. O Sistema valida a nota de papel-moedainserida. |
+| |4. O Sistema adiciona o valor ao saldo disponível. |
+| |5. O Sistema informa que a nota de papelmoeda foi aceita. |
+| |6. O sistema informa o saldo atual. Caso de Uso é encerrado.|
 
