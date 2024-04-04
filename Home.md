@@ -118,3 +118,8 @@ sua operação.
 | |2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papelmoeda. |
 | |3. O Sistema zera o valor do saldo. |
 | |3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
+
+### 1.4 _**Protótipos**_
+#### 1.4.1 _**Tela principal**_
+
+![image](https://github.com/VinRodrigues/TicketMachineR/assets/99925877/a9506270-8878-45fd-88b5-b4f5683e91f8)
