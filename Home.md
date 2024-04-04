@@ -12,3 +12,17 @@ sua operação.
 | Cliente | Usuário da máquina de vender bilhetes.|
 ### 1.2 _**Diagrama de caso de uso**_
 ![image](https://github.com/VinRodrigues/TicketMachineR/assets/99925877/fc4c826c-8f8d-4990-b639-011fc0cd9c9f)
+### 1.3 _**Especificação de Caso de Uso**_
+#### 1.3.1 _**CSU01 – Inserir dinheiro**_
+
+| Identificador|CSU01 |
+| --- | --- |
+| **Atores**|Cliente |
+| **Sumario**| Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.|
+| **Complexidade**|Medio |
+| **Regras Negocio**|N/D |
+| **Pré-Condições**|N/D |
+| **Pros-Condição**|O valor inserido é adicionado ao saldo total disponível. |
+| **Pontos de Inclusão**|N/D|
+| **Pontos de inclusão**|N/D |
+
