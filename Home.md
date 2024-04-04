@@ -33,7 +33,7 @@ sua operação.
 | **Pré-Condições**|N/D |
 | **Pós-Condição**|O valor inserido é adicionado ao saldo total disponível. |
 | **Pontos de Inclusão**|N/D|
-| **Pontos de inclusão**|N/D |
+| **Pontos de Extensão**|N/D |
 
 
 | Fluxo Principal |
@@ -58,6 +58,7 @@ sua operação.
 |3. O Cliente retira a nota de papel-moeda. | |
 | |4. Volta ao passo 6 do Fluxo Principal. |
 
+***
 
 #### 1.3.2 _**CSU02 – Solicitar bilhete**_
 
@@ -71,7 +72,7 @@ sua operação.
 | **Pré-Condições**|N/D |
 | **Pós-Condição**|Um bilhete é impresso e seu valor é debitado do saldo |
 | **Pontos de Inclusão**|N/D|
-| **Pontos de inclusão**|N/D |
+| **Pontos de Extensão**|N/D |
 
 
 | Fluxo Principal |
@@ -91,4 +92,29 @@ sua operação.
 | | 1. O Sistema informa que o saldo é insuficiente.|
 | |2. Volta ao passo 3 do Fluxo Principal.|
 
+***
 
+#### 1.3.2 _**CSU03 – Solicitar troco**_
+
+| Identificador|CSU03 |
+| --- | --- |
+| **Nome**|Solicitar troco |
+| **Atores**|Cliente |
+| **Sumario**| O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.|
+| **Complexidade**|Fácil |
+| **Regras Negocio**|N/D |
+| **Pré-Condições**|N/D |
+| **Pós-Condição**|O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado. |
+| **Pontos de Inclusão**|N/D|
+| **Pontos de Extensão**|N/D |
+
+
+| Fluxo Principal |
+| --- |
+
+|**Ações do Ator**|**Ações do Sistema**|
+| --- | --- |
+| 1. O Cliente solicita devolução do saldo restante como troco.| |
+| |2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papelmoeda. |
+| |3. O Sistema zera o valor do saldo. |
+| |3. O sistema informa o saldo atual. Caso de Uso é encerrado. |
