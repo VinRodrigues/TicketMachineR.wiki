@@ -1,3 +1,11 @@
+# ATIVIDADE 6 - TICKET MACHINE CORRIGIDO
+PROFESSOR: CALEBE DE PAULA
+
+MEMBROS: IAN ROCHA 22.119.051-5 | VINÍCIUS RODRIGUES 22.120.057-9
+ 
+
+***
+
 
 # **Ticket Machine** 
 
@@ -19,10 +27,10 @@ sua operação.
 | --- | --- |
 | **Atores**|Cliente |
 | **Sumario**| Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.|
-| **Complexidade**|Medio |
+| **Complexidade**|Médio |
 | **Regras Negocio**|N/D |
 | **Pré-Condições**|N/D |
-| **Pros-Condição**|O valor inserido é adicionado ao saldo total disponível. |
+| **Pós-Condição**|O valor inserido é adicionado ao saldo total disponível. |
 | **Pontos de Inclusão**|N/D|
 | **Pontos de inclusão**|N/D |
 
