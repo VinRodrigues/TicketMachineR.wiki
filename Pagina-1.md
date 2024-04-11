@@ -118,4 +118,5 @@ sua operação.
 ### 1.4 _**Protótipos**_
 #### 1.4.1 _**Tela principal**_
 
-![image](https://github.com/VinRodrigues/TicketMachineR/assets/99925877/a9506270-8878-45fd-88b5-b4f5683e91f8)
+
+![Prototipo01](https://github.com/VinRodrigues/TicketMachineR/assets/99925877/c8e3f1fd-b903-4d5e-9349-06214164808f)
